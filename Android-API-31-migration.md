@@ -15,7 +15,7 @@ Error on installing apk to device or emulator -
 
 **Update config.xml with manifest changes**
 
-    <edit-config file="AndroidManifest.xml" mode="merge"   target="/manifest/application/activity[@android:name='MainActivity']"  
+    <edit-config file="AndroidManifest.xml" mode="merge" target="/manifest/application/activity[@android:name='MainActivity']"  
     xmlns:android="http://schemas.android.com/apk/res/android">
        <activity android:exported="true" />
     </edit-config>
@@ -24,7 +24,7 @@ Error on installing apk to device or emulator -
  
 **Update config.xml with manifest changes**
 
-    <edit-config file="AndroidManifest.xml" mode="merge"  `
+    <edit-config file="AndroidManifest.xml" mode="merge"  
     target="/manifest/application/service[@android:name='com.gae.scaffolder.plugin.MyFirebaseMessagingService']" 
     xmlns:android="http://schemas.android.com/apk/res/android">
       <service android:exported="true" />
