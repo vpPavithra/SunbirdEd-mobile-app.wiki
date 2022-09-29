@@ -47,3 +47,10 @@ Again
     npm run ionic-build
 
 Install generated apk ./platform/android/app/build/output/apk/staging/debug/stagingDebug-3.9.local.apk
+
+
+#### _Note_: 
+
+If an error exits - Android Studio error “Installed build tools revision 31.0.0 is corrupted
+
+[[https://stackoverflow.com/questions/68387270/android-studio-error-installed-build-tools-revision-31-0-0-is-corrupted]]
